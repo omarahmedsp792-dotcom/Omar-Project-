@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memory Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- شاشة البداية -->
+  <div id="overlay">
+    <div class="overlay-content">
+      <h2>Welcome to the Memory Game</h2>
+      <button id="startBtn">Start</button>
+    </div>
+  </div>
+
+  <!-- المستطيل العلوي -->
+  <div class="top-bar">
+    <span id="playerName">Hello:</span>
+    <span id="wrongTries">Wrong Tries: 0</span>
+  </div>
+
+  <!-- ساحة اللعبة -->
+  <div class="game-board" id="game-board"></div>
+
+  <!-- الأصوات -->
+  <audio id="flip-sound" src="https://www.soundjay.com/buttons/button-16.mp3"></audio>
+  <audio id="match-sound" src="https://www.soundjay.com/misc/sounds/bell-ringing-05.mp3"></audio>
+  <audio id="fail-sound" src="https://www.soundjay.com/button/beep-07.wav"></audio>
+  <audio id="win-sound" src="https://www.soundjay.com/human/applause-8.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
